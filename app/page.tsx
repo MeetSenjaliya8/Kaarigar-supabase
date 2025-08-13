@@ -164,14 +164,13 @@ export default function JobSection() {
         <div className="job-browse">
           <p>
             A tons of top tech jobs are waiting for you.{" "}
-            <a href="jobs.html">Browse all jobs</a>
+            <a href="#">Browse all jobs</a>
           </p>
         </div>
       </div>
     </section>
 
     <Footer/>
-
     </>
   );
 }

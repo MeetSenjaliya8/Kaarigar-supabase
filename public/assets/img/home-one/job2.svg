@@ -1,0 +1,33 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jobGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D97706;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="100" height="100" fill="url(#jobGrad2)" rx="12"/>
+  
+  <!-- Construction/Worker icon -->
+  <g transform="translate(25, 20)">
+    <!-- Hard hat -->
+    <path d="M10 15 Q10 5 25 5 Q40 5 40 15 L35 20 L15 20 Z" fill="white" fill-opacity="0.9"/>
+    
+    <!-- Worker body -->
+    <rect x="18" y="20" width="14" height="25" fill="white" fill-opacity="0.7" rx="2"/>
+    
+    <!-- Tools -->
+    <rect x="5" y="25" width="8" height="3" fill="white" fill-opacity="0.8" rx="1"/>
+    <rect x="37" y="25" width="8" height="3" fill="white" fill-opacity="0.8" rx="1"/>
+    
+    <!-- Construction elements -->
+    <rect x="15" y="50" width="20" height="3" fill="white" fill-opacity="0.6"/>
+    <rect x="12" y="48" width="4" height="7" fill="white" fill-opacity="0.5"/>
+    <rect x="34" y="48" width="4" height="7" fill="white" fill-opacity="0.5"/>
+  </g>
+  
+  <!-- Company initial -->
+  <text x="85" y="20" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="white" fill-opacity="0.8">
+    C
+  </text>
+</svg>
